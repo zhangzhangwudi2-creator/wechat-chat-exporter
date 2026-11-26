@@ -44,6 +44,14 @@
 
 ---
 
+## 界面与导出效果
+
+| 主界面（实时瞄准与 F8/F9 热键日志） | 发送人聚类还原与多格式导出对比 |
+| :---: | :---: |
+| ![WeChat Chat Exporter GUI](assets/gui-preview.png) | ![发送人还原与多格式导出对比](assets/export-comparison.png) |
+
+---
+
 ## 工作原理
 
 ```mermaid
@@ -137,8 +145,11 @@ wechat-chat-exporter/
 │   ├── ocr_parser.py        # RapidOCR 离线识别、帧判重、跨屏重叠去重与发送人回填
 │   ├── batch_crawler.py     # F9 嵌套卡片自动点开、缩略图序列去重与安全关窗
 │   └── formatters.py        # TXT / Markdown / JSON 多格式输出与汇总追加
+├── assets/
+│   ├── gui-preview.png          # 脱敏桌面主界面截图
+│   └── export-comparison.png    # 发送人聚类还原与导出格式对比图
 ├── tests/
-│   └── test_exporter.py     # 16 项全离线自包含单元测试与回归测试
+│   └── test_exporter.py         # 9 组全离线自包含单元测试与回归测试（覆盖 16+ 核心与反例场景）
 ├── run.bat                  # Windows 一键启动脚本
 ├── requirements.txt
 ├── pyproject.toml
